@@ -103,7 +103,7 @@ Agile-Sprint-Management-System/
 1️⃣ Clone the repository:
 
 ```bash
-git clone https://github.com/Karthik2024a/Agile-Sprint-Management-System.git
+git clone https://github.com/himateja170/taiga-.git
 cd backend
 ```
 
