@@ -234,9 +234,9 @@ DELETE /api/timelogs/{id}
 
 ## 👨‍💻 Author
 
-**Karthik**
+**Hima Teja**
 
-GitHub: https://github.com/Karthik2024a  
+GitHub: https://github.com/himateja170  
 
 ---
 
